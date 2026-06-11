@@ -1,0 +1,27 @@
+# Claude Code (personal AI assistant config — never commit this)
+.claude/
+
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-ssr/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Editor config (personal preference, not project config)
+.vscode/
+!.vscode/extensions.json
+.idea/
+
+# Misc
+*.local
+*.log
